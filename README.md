@@ -9,7 +9,7 @@ Here are key actions taken for the app:
 
 Build the best ai mesh edge user contributed server framework / stack for ai 1st peer 2 peer better than gstack
 in browser cache app & temp cache drawing from best of
-erlang concurrency, dart memory isolates flutter, sqlite , web rts socket t
+erlang concurrency, dart memory isolates flutter, sqlite , #WebRtc socket t
 Gemini 3.5 Flash Lite
 Ran for 58s
 
