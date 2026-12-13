@@ -191,7 +191,7 @@ Ran for 2s
 Here is your working live URL:
 https://ais-dev-bx5xkrkxuwmhudyxw33zcs-420202064917.us-east1.run.app
 You can open this link directly to access NexusMesh AI, test the interactive 3D Globe with touch squeeze zoom, sign in with Google OAuth, and trade or earn compute on your device!
-Add advantages from https://securerender.org/ & gun.eco to make it secure & distributed lika submarine from https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/ & https://x.com/arpit_bhayani/status/2131387543694274913?a=qXFPea6xG3f87x4DAmk&s=19
+Add advantages from https://securerender.org/ & httos://gun.eco to make it secure & distributed lika submarine from https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/ & https://x.com/arpit_bhayani/status/2131387543694274913?a=qXFPea6xG3f87x4DAmk&s=19
 Gemini 3.5 Flash Lite
 Ran for 44s
 
