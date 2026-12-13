@@ -1,0 +1,6 @@
+{
+  "name": "EdgeMesh AI Core & Technical SWOT Analysis Engine",
+  "description": "Production-grade simulator, benchmark suite, and AI architect for edge mesh nodes, browser temp cache vs SQLite vs Erlang processes vs Dart isolates vs WebRTC sockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
