@@ -1,0 +1,1 @@
+NexusMesh AI, an ultra-high performance edge peer-to-peer server framework combining Erlang actor concurrency, Dart memory isolates, reactive WASM SQLite WAL storage, WebRTC mesh networking, and Gemini AI prompt routing.
